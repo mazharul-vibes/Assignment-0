@@ -1,7 +1,7 @@
 /*
  * filename: SumOfFloats.java
- * student name: [TYPE YOUR FULL NAME HERE]
- * student identity number: [TYPE YOUR STUDENT ID HERE]
+ * student name: Mazharul Islam
+ * student identity number: 115729
  * purpose: Reads up to 10 float numbers from user (stops at -1.0) and shows their sum.
  * date: 5 March 2026
  */
